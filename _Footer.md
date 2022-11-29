@@ -1,13 +1,13 @@
 <main>
     Content
   </main>
-<!--Some of this HTML is directly from Pavilion.  You can change it to whatever you want if you want to mimic this design.-->
+<!--Some of this HTML is directly from CellarDoor.  You can change it to whatever you want if you want to mimic this design.-->
 <footer class="flex-rw">
   
   <ul class="footer-list-top">
     <li>
-      <h4 class="footer-list-header">About Pavilion</h4></li>
-    <li><a href='/shop/about-mission' class="generic-anchor footer-list-anchor" itemprop="significantLink">GET TO KNOW US</a></li>
+      <h4 class="footer-list-header">About Cellar Door</h4></li>
+    <li><a href='/shop/about-mission' class="generic-anchor footer-list-anchor" itemprop="significantLink">GET TO KNOW ME</a></li>
     <li><a href='/promos.html' class="generic-anchor footer-list-anchor" itemprop="significantLink">PROMOS</a></li>
     <li><a href='/retailers/new-retailers.html' class="generic-anchor footer-list-anchor" itemprop="significantLink">BECOME A RETAILER</a></li>
 
